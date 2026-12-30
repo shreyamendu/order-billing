@@ -5,7 +5,8 @@
   <artifactId>order-billing</artifactId>
   <version>1.0.0</version>
   <properties>
-    <maven.compiler.release>17</maven.compiler.release>
+    <maven.compiler.source>21</maven.compiler.source>
+    <maven.compiler.target>21</maven.compiler.target>
     <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
     <jfrog.url>https://example.invalid/artifactory</jfrog.url>
     <jfrog.repo>app-maven-local</jfrog.repo>
