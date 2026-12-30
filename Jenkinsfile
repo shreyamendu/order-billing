@@ -2,7 +2,7 @@ pipeline {
     agent any
     tools {
         jdk   'jdk-21'
-        maven 'maven-3.9'
+        maven 'Maven3'
     }
     options {
         timestamps()
