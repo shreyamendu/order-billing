@@ -24,7 +24,7 @@ pipeline {
         VERSION     = "1.0.${env.BUILD_NUMBER}"
         JFROG_URL   = 'https://18.61.0.114/artifactory'
         JFROG_REPO  = 'libs-snapshot-local'
-        REPO        = credentials('adminvariable')   // gives REPO_USR, REPO_PSW
+        REPO        = credentials('variableJfrog')   // gives REPO_USR, REPO_PSW
     }
     stages {
         stage('Validate Inputs') {
